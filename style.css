@@ -1,0 +1,72 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+  background: #f4f4f9;
+}
+.todo-container {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Task 2: Completed Style */
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.btn-group {
+  display: flex;
+  gap: 5px;
+}
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+}
+#addBtn {
+  background: #28a745;
+  color: white;
+}
+.edit-btn {
+  background: #ffc107;
+}
+.delete-btn {
+  background: #dc3545;
+  color: white;
+}
+.danger-btn {
+  width: 100%;
+  margin-top: 20px;
+  background: #333;
+  color: white;
+}
